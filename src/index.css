@@ -1,0 +1,336 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", "Mukta Malar", system-ui, -apple-system, sans-serif;
+  --font-heading: "Montserrat", "Mukta Malar", system-ui, -apple-system, sans-serif;
+}
+
+/* ============================================================================
+   5-Color Theme Palette System (Zero-Jank CSS Custom Properties)
+   ============================================================================ */
+:root,
+:root[data-palette="celestial_gold"] {
+  --accent-primary: #b45309;
+  --accent-primary-hover: #92400e;
+  --accent-primary-fg: #ffffff;
+  --accent-text: #92400e;
+  --accent-soft-bg: rgba(217, 119, 6, 0.11);
+  --accent-soft-bg-hover: rgba(217, 119, 6, 0.18);
+  --accent-soft-border: rgba(217, 119, 6, 0.34);
+  --accent-secondary: #d97706;
+  --accent-grid-border: rgba(146, 64, 14, 0.72);
+  --accent-grid-gap: rgba(180, 83, 9, 0.18);
+  --accent-ring: rgba(217, 119, 6, 0.55);
+  --accent-bar-start: #d97706;
+  --accent-bar-end: #10b981;
+}
+
+html.dark,
+html.dark[data-palette="celestial_gold"] {
+  --accent-primary: #d97706;
+  --accent-primary-hover: #f59e0b;
+  --accent-primary-fg: #0b0f19;
+  --accent-text: #fbbf24;
+  --accent-soft-bg: rgba(245, 158, 11, 0.15);
+  --accent-soft-bg-hover: rgba(245, 158, 11, 0.24);
+  --accent-soft-border: rgba(251, 191, 36, 0.38);
+  --accent-secondary: #f59e0b;
+  --accent-grid-border: rgba(251, 191, 36, 0.42);
+  --accent-grid-gap: #2d3748;
+  --accent-ring: rgba(251, 191, 36, 0.55);
+  --accent-bar-start: #f59e0b;
+  --accent-bar-end: #34d399;
+}
+
+:root[data-palette="vedic_saffron"] {
+  --accent-primary: #c2410c;
+  --accent-primary-hover: #9a3412;
+  --accent-primary-fg: #ffffff;
+  --accent-text: #c2410c;
+  --accent-soft-bg: rgba(234, 88, 12, 0.1);
+  --accent-soft-bg-hover: rgba(234, 88, 12, 0.17);
+  --accent-soft-border: rgba(234, 88, 12, 0.32);
+  --accent-secondary: #ea580c;
+  --accent-grid-border: rgba(154, 52, 18, 0.72);
+  --accent-grid-gap: rgba(194, 65, 12, 0.18);
+  --accent-ring: rgba(234, 88, 12, 0.55);
+  --accent-bar-start: #ea580c;
+  --accent-bar-end: #f59e0b;
+}
+
+html.dark[data-palette="vedic_saffron"] {
+  --accent-primary: #ea580c;
+  --accent-primary-hover: #f97316;
+  --accent-primary-fg: #ffffff;
+  --accent-text: #fb923c;
+  --accent-soft-bg: rgba(249, 115, 22, 0.16);
+  --accent-soft-bg-hover: rgba(249, 115, 22, 0.25);
+  --accent-soft-border: rgba(251, 146, 60, 0.4);
+  --accent-secondary: #f97316;
+  --accent-grid-border: rgba(251, 146, 60, 0.44);
+  --accent-grid-gap: #2d3748;
+  --accent-ring: rgba(251, 146, 60, 0.55);
+  --accent-bar-start: #f97316;
+  --accent-bar-end: #fbbf24;
+}
+
+:root[data-palette="emerald_panchangam"] {
+  --accent-primary: #047857;
+  --accent-primary-hover: #065f46;
+  --accent-primary-fg: #ffffff;
+  --accent-text: #047857;
+  --accent-soft-bg: rgba(5, 150, 105, 0.1);
+  --accent-soft-bg-hover: rgba(5, 150, 105, 0.17);
+  --accent-soft-border: rgba(5, 150, 105, 0.32);
+  --accent-secondary: #059669;
+  --accent-grid-border: rgba(6, 95, 70, 0.72);
+  --accent-grid-gap: rgba(4, 120, 87, 0.17);
+  --accent-ring: rgba(16, 185, 129, 0.55);
+  --accent-bar-start: #059669;
+  --accent-bar-end: #0891b2;
+}
+
+html.dark[data-palette="emerald_panchangam"] {
+  --accent-primary: #10b981;
+  --accent-primary-hover: #34d399;
+  --accent-primary-fg: #0b0f19;
+  --accent-text: #34d399;
+  --accent-soft-bg: rgba(16, 185, 129, 0.15);
+  --accent-soft-bg-hover: rgba(16, 185, 129, 0.24);
+  --accent-soft-border: rgba(52, 211, 153, 0.38);
+  --accent-secondary: #34d399;
+  --accent-grid-border: rgba(52, 211, 153, 0.42);
+  --accent-grid-gap: #2d3748;
+  --accent-ring: rgba(52, 211, 153, 0.55);
+  --accent-bar-start: #34d399;
+  --accent-bar-end: #22d3ee;
+}
+
+:root[data-palette="navaratna_sapphire"] {
+  --accent-primary: #1d4ed8;
+  --accent-primary-hover: #1e40af;
+  --accent-primary-fg: #ffffff;
+  --accent-text: #1d4ed8;
+  --accent-soft-bg: rgba(37, 99, 235, 0.1);
+  --accent-soft-bg-hover: rgba(37, 99, 235, 0.17);
+  --accent-soft-border: rgba(37, 99, 235, 0.32);
+  --accent-secondary: #2563eb;
+  --accent-grid-border: rgba(30, 58, 138, 0.78);
+  --accent-grid-gap: rgba(29, 78, 216, 0.17);
+  --accent-ring: rgba(59, 130, 246, 0.55);
+  --accent-bar-start: #2563eb;
+  --accent-bar-end: #06b6d4;
+}
+
+html.dark[data-palette="navaratna_sapphire"] {
+  --accent-primary: #3b82f6;
+  --accent-primary-hover: #60a5fa;
+  --accent-primary-fg: #0b0f19;
+  --accent-text: #60a5fa;
+  --accent-soft-bg: rgba(59, 130, 246, 0.16);
+  --accent-soft-bg-hover: rgba(59, 130, 246, 0.25);
+  --accent-soft-border: rgba(96, 165, 250, 0.4);
+  --accent-secondary: #60a5fa;
+  --accent-grid-border: rgba(96, 165, 250, 0.44);
+  --accent-grid-gap: #2d3748;
+  --accent-ring: rgba(96, 165, 250, 0.55);
+  --accent-bar-start: #60a5fa;
+  --accent-bar-end: #34d399;
+}
+
+:root[data-palette="mystic_amethyst"] {
+  --accent-primary: #6d28d9;
+  --accent-primary-hover: #5b21b6;
+  --accent-primary-fg: #ffffff;
+  --accent-text: #6d28d9;
+  --accent-soft-bg: rgba(124, 58, 237, 0.1);
+  --accent-soft-bg-hover: rgba(124, 58, 237, 0.17);
+  --accent-soft-border: rgba(124, 58, 237, 0.32);
+  --accent-secondary: #7c3aed;
+  --accent-grid-border: rgba(91, 33, 182, 0.74);
+  --accent-grid-gap: rgba(109, 40, 217, 0.17);
+  --accent-ring: rgba(139, 92, 246, 0.55);
+  --accent-bar-start: #7c3aed;
+  --accent-bar-end: #ec4899;
+}
+
+html.dark[data-palette="mystic_amethyst"] {
+  --accent-primary: #8b5cf6;
+  --accent-primary-hover: #a78bfa;
+  --accent-primary-fg: #ffffff;
+  --accent-text: #c4b5fd;
+  --accent-soft-bg: rgba(139, 92, 246, 0.16);
+  --accent-soft-bg-hover: rgba(139, 92, 246, 0.25);
+  --accent-soft-border: rgba(167, 139, 250, 0.42);
+  --accent-secondary: #a78bfa;
+  --accent-grid-border: rgba(167, 139, 250, 0.44);
+  --accent-grid-gap: #2d3748;
+  --accent-ring: rgba(167, 139, 250, 0.55);
+  --accent-bar-start: #a78bfa;
+  --accent-bar-end: #34d399;
+}
+
+/* Theme utility classes bound directly to active CSS custom properties */
+.theme-btn-primary {
+  background-color: var(--accent-primary);
+  color: var(--accent-primary-fg);
+}
+.theme-btn-primary:hover:not(:disabled) {
+  background-color: var(--accent-primary-hover);
+}
+
+.theme-btn-soft {
+  background-color: var(--accent-soft-bg);
+  color: var(--accent-text);
+  border-color: var(--accent-soft-border);
+}
+.theme-btn-soft:hover:not(:disabled) {
+  background-color: var(--accent-soft-bg-hover);
+}
+
+.theme-text-accent {
+  color: var(--accent-text);
+}
+
+.theme-ring-focus:focus-visible,
+.theme-ring-focus:focus {
+  outline: none;
+  box-shadow: 0 0 0 2px var(--accent-ring);
+}
+
+.theme-chart-grid {
+  border-color: var(--accent-grid-border);
+  background-color: var(--accent-grid-gap);
+}
+
+.theme-progress-fill {
+  background: linear-gradient(90deg, var(--accent-bar-start), var(--accent-bar-end));
+}
+
+@layer base {
+  html,
+  body {
+    font-family: var(--font-sans);
+    font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    font-family: var(--font-heading);
+  }
+
+  html.dark {
+    color-scheme: dark;
+  }
+}
+
+/* ============================================================================
+   English FULL CAPS vs Tamil Natural Script Discipline
+   ============================================================================ */
+.lang-en {
+  text-transform: uppercase;
+  letter-spacing: 0.025em;
+}
+
+.lang-en input::placeholder,
+.lang-en textarea::placeholder {
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+}
+
+.lang-en button,
+.lang-en select,
+.lang-en option,
+.lang-en label,
+.lang-en th,
+.lang-en td {
+  text-transform: uppercase;
+}
+
+.lang-en input:not([type="date"]):not([type="time"]):not([type="number"]) {
+  text-transform: none;
+  letter-spacing: normal;
+}
+
+.lang-en .preserve-case,
+.lang-en .preserve-case * {
+  text-transform: none !important;
+  letter-spacing: normal !important;
+}
+
+.lang-ta,
+.lang-ta *,
+.lang-ta *::placeholder {
+  text-transform: none !important;
+  letter-spacing: 0 !important;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* South Indian chart classic Lagna double diagonal lines */
+.lagna-diagonal-bg {
+  background-image: linear-gradient(
+    -45deg,
+    transparent calc(100% - 26px),
+    rgba(217, 119, 6, 0.72) calc(100% - 26px),
+    rgba(217, 119, 6, 0.72) calc(100% - 24px),
+    transparent calc(100% - 24px),
+    transparent calc(100% - 17px),
+    rgba(6, 182, 212, 0.85) calc(100% - 17px),
+    rgba(6, 182, 212, 0.85) calc(100% - 15px),
+    transparent calc(100% - 15px)
+  );
+}
+
+/* Off-screen Export Cards for html2canvas PNG & 2-Page A4 Portrait PDF */
+.export-card-offscreen {
+  position: fixed;
+  left: -9999px;
+  top: 0;
+  width: 840px;
+  z-index: -1;
+  pointer-events: none;
+}
+
+.export-dasha-offscreen {
+  position: fixed;
+  left: -9999px;
+  top: 0;
+  width: 840px;
+  z-index: -1;
+  pointer-events: none;
+}
+
+@media print {
+  @page {
+    size: A4 portrait;
+    margin: 8mm;
+  }
+
+  * {
+    -webkit-print-color-adjust: exact !important;
+    print-color-adjust: exact !important;
+  }
+
+  .no-print {
+    display: none !important;
+  }
+
+  .export-card-offscreen {
+    position: static !important;
+    left: auto !important;
+    top: auto !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    z-index: auto !important;
+    pointer-events: auto !important;
+    box-shadow: none !important;
+  }
+}

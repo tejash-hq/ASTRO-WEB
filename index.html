@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Thirukanidha Jyotish — South Indian Vedic Astrology</title>
+    <meta
+      name="description"
+      content="Precision South Indian D1 Rasi chart calculator, Vimshottari Dasha tree, and Reverse Time-Machine planetary alignment finder powered by astronomical ephemeris calculations."
+    />
+    <meta property="og:title" content="Thirukanidha Jyotish — South Indian Vedic Astrology" />
+    <meta
+      property="og:description"
+      content="Precision South Indian D1 Rasi chart calculator, Vimshottari Dasha tree, and Reverse Time-Machine planetary alignment finder powered by astronomical ephemeris calculations."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800&family=Mukta+Malar:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('thirukanidha_theme');
+          if (saved === 'dark') {
+            document.documentElement.classList.add('dark');
+          }
+          var palette = localStorage.getItem('thirukanidha_palette') || 'celestial_gold';
+          document.documentElement.setAttribute('data-palette', palette);
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body class="bg-[#F6F7FB] dark:bg-[#0B0F19] text-slate-900 dark:text-[#F8FAFC] antialiased selection:bg-amber-200 dark:selection:bg-amber-500/30 selection:text-slate-900 dark:selection:text-amber-100 transition-colors duration-300 ease-in-out">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
